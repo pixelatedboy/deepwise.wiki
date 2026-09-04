@@ -12,3 +12,27 @@ deepwise provides you:
 - **Serialisation**: planned ``save``/``load`` functions.
 
 The library is ideal when you need fine‑grained control over training, freezing, gradient accumulation, or forward pass logic.
+
+---
+
+## Installation
+
+### From Source
+
+```bash
+git clone https://github.com/pixelatedboy/deepwise.git
+cd deepwise
+
+cargo build --release
+cp target/release/libdeepwise.so target/release/deepwise.so
+export PYTHONPATH=$(pwd)/target/release:$PYTHONPATH
+```
+
+### Using pip
+
+```
+git clone https://github.com/pixelatedboy/deepwise.git
+cd deepwise
+
+pip install .
+```
